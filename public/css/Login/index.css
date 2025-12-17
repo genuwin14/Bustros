@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,700,900');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+/* Logo Styling */
+.logo {
+    height: 40px;
+    width: auto;
+    border-radius: 10px;
+}
+
+/* Breadcrumb Styling */
+.breadcrumb {
+    background: none;
+    padding: 0;
+    margin-bottom: 1rem;
+    
+}
+
+.breadcrumb-item {
+    font-size: 16px;
+}
+
+/* Active (Underlined) Role */
+.role-switch {
+    text-decoration: none;
+    color: #6c757d;
+    transition: color 0.3s ease-in-out;
+}
+
+.role-switch.active {
+    font-weight: bold;
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+/* Hover effect for links */
+.role-switch:hover {
+    color: #0d6efd;
+}
+
+/* Button Hover Animation */
+.btn-primary {
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Eye Icon Styling */
+.eye-icon {
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.3s ease-in-out;
+}
+
+.eye-icon:hover {
+    color: #0b5ed7;
+}
+

@@ -1,0 +1,59 @@
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.calendar-inventory-container {
+    display: flex;
+    justify-content: space-between; /* Aligns calendar and inventory cards horizontally */
+    gap: 20px; /* Adds space between the cards */
+    width: 100%; /* Ensures the container takes up the full available width */
+    margin-top: 20px; /* Adds space between the top section and the calendar-inventory section */
+}
+
+.calendar-card,
+.inventory-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    width: 48%; /* Each card takes up 48% of the available width */
+    height: 350px; /* Ensures both cards have equal height */
+    overflow: hidden; /* Ensures content stays within the bounds of the card */
+}
+
+#calendar {
+    width: 100%; /* Ensures the calendar fits inside the card */
+    height: 100%; /* Ensures the calendar fills the card */
+}
+
+#inventoryChart {
+    width: 100%; /* Ensures the chart fills the inventory card */
+    height: 100%; /* Ensures the chart fills the card */
+}
+
+.bottom-section {
+    margin-top: 30px; /* Adds space between the calendar/inventory section and the new bottom section */
+    width: 103%;
+}
+
+.admin-card,
+.sales-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    min-width: 200px;
+    text-align: left;
+}
+
+.dashboard-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 20px;
+    width: 100%;
+}
